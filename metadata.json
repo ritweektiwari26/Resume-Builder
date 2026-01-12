@@ -1,0 +1,8 @@
+{
+  "name": "HirePulse AI",
+  "description": "A futuristic AI-powered job portal featuring instant resume analysis, personalized job matching, and intelligent job description generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
